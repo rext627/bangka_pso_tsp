@@ -1,0 +1,518 @@
+{% extends "layout.html" %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=2.9">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="hero-section fade-in-up">
+  <div class="hero-icon">
+    <i class="bi bi-globe2"></i>
+  </div>
+  <div class="hero-content">
+    <h1>SmartTour Bangka</h1>
+    <p class="lead">
+      Temukan rute wisata terbaik di Pulau Bangka dengan teknologi AI canggih
+    </p>
+    <div class="d-flex justify-content-center align-items-center gap-3 mb-4">
+      <span class="badge bg-primary">
+        <i class="bi bi-cpu me-1"></i>AI-Powered
+      </span>
+      <span class="badge bg-success">
+        <i class="bi bi-lightning me-1"></i>Real-time
+      </span>
+      <span class="badge bg-warning">
+        <i class="bi bi-geo-alt me-1"></i>GPS Ready
+      </span>
+    </div>
+    
+    <div class="row row-cols-1 row-cols-md-2 g-4 mt-2">
+      <div class="col">
+        <div class="card shadow-sm border-0 pso-card">
+          <div class="card-body text-center">
+            <i class="bi bi-cpu mb-3"></i>
+            <h5 class="card-title">Algoritma PSO</h5>
+            <p class="card-text">Particle Swarm Optimization adalah algoritma cerdas yang meniru perilaku koloni burung dan ikan untuk menemukan rute terpendek dan optimal.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card shadow-sm border-0 pso-card">
+          <div class="card-body text-center">
+            <i class="bi bi-graph-up mb-3"></i>
+            <h5 class="card-title">Optimasi Cerdas</h5>
+            <p class="card-text">Sistem kami menganalisis jarak, waktu tempuh, dan preferensi Anda untuk memberikan rekomendasi rute wisata yang paling efisien.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Navigation Form Card -->
+<div class="card shadow-sm border-0 mb-5 fade-in-up">
+  <div class="card-header">
+    <h4 class="mb-0">
+      <i class="bi bi-compass me-2"></i>PSO Navigator - Rencanakan Perjalanan Anda
+    </h4>
+  </div>
+  <div class="card-body">
+         <!-- Quick Tips -->
+     <div class="alert alert-info alert-dismissible fade show border-0 mb-4" id="tips-alert">
+       <div class="d-flex align-items-start">
+         <div class="flex-grow-1">
+           <h6 class="alert-heading mb-2">💡 Tips Perjalanan:</h6>
+           <ul class="mb-0 ms-3 small">
+             <li>Gunakan <strong>GPS Otomatis</strong> jika Anda ingin mulai dari lokasi Anda saat ini</li>
+             <li>Pilih <strong>Manual</strong> jika Anda ingin mulai dari destinasi wisata tertentu</li>
+             <li>Centang <strong>minimal 1 destinasi</strong> untuk mendapatkan rute optimal</li>
+             <li>Semakin banyak destinasi dipilih, semakin akurat perhitungan rute</li>
+           </ul>
+         </div>
+       </div>
+       <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+     </div>
+
+    <form method="POST" class="row g-4">
+      <!-- Location Selection -->
+      <div class="col-12">
+        <div class="btn-group w-100" role="group">
+          <input type="radio" class="btn-check" name="location_choice" id="manual" value="manual" autocomplete="off" {% if request.form.location_choice != 'automatic' %}checked{% endif %}>
+          <label class="btn btn-outline-primary" for="manual">
+            <i class="bi bi-hand-index me-2"></i>Pilih Manual
+          </label>
+          <input type="radio" class="btn-check" name="location_choice" id="automatic" value="automatic" autocomplete="off" {% if request.form.location_choice == 'automatic' %}checked{% endif %}>
+          <label class="btn btn-outline-primary" for="automatic">
+            <i class="bi bi-gps me-2"></i>Gunakan GPS
+          </label>
+        </div>
+        <div class="form-text mt-4">
+          <i class="bi bi-info-circle me-1"></i>
+          <span id="location-tip">Pilih lokasi awal untuk memulai perjalanan wisata Anda</span>
+        </div>
+      </div>
+      
+      <div class="col-md-6" id="manual_div" {% if request.form.location_choice == 'automatic' %}style="display:none;"{% endif %}>
+        <div class="form-floating">
+          <select class="form-select" id="start_location" name="start_location">
+            <option value="">-- Pilih Lokasi --</option>
+            {% for loc in locations %}
+              <option value="{{ loc.id }}" {% if request.form.start_location == loc.id|string %}selected{% endif %}>{{ loc.name }}</option>
+            {% endfor %}
+          </select>
+          <label for="start_location">
+            <i class="bi bi-pin-map me-2"></i>Lokasi Awal
+          </label>
+        </div>
+        {% if error_start_location %}
+          <div class="text-danger small mt-2">
+            <i class="bi bi-exclamation-triangle me-1"></i>{{ error_start_location }}
+          </div>
+        {% endif %}
+      </div>
+      <div class="col-md-6"></div>
+
+      <!-- Destination Selection -->
+      <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <label class="form-label fw-semibold mb-0">
+            <i class="bi bi-map me-2"></i>Destinasi Wisata yang Ingin Dikunjungi:
+          </label>
+          <div class="text-end">
+            <small class="text-success">
+              <i class="bi bi-check-circle me-1"></i>
+              <span id="selected-count">0</span> destinasi dipilih
+            </small>
+          </div>
+        </div>
+        
+        <!-- Quick Selection Buttons -->
+        <div class="mb-3">
+          <div class="btn-group btn-group-sm" role="group">
+            <button type="button" class="btn btn-outline-secondary" id="select-all">
+              <i class="bi bi-check-all me-1"></i>Pilih Semua
+            </button>
+            <button type="button" class="btn btn-outline-secondary" id="clear-all">
+              <i class="bi bi-x-circle me-1"></i>Hapus Semua
+            </button>
+          </div>
+        </div>
+        
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3">
+          {% for loc in locations %}
+          <div class="col">
+            <div class="destination-card">
+              <div class="form-check">
+                <input class="form-check-input destination-checkbox" type="checkbox" id="loc{{ loc.id }}" name="manual_locations" value="{{ loc.id }}" {% if loc.id|string in request.form.getlist('manual_locations') %}checked{% endif %}>
+                <label class="form-check-label fw-medium ms-2" for="loc{{ loc.id }}">
+                  <i class="bi bi-geo-alt me-1 text-primary"></i>{{ loc.name }}
+                </label>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+        
+                 <div class="form-text mt-3">
+           <i class="bi bi-info-circle me-1"></i>
+           Pilih minimal 1 destinasi untuk mendapatkan rute optimal. Semakin banyak destinasi dipilih, semakin akurat perhitungan AI.
+         </div>
+        
+        {% if error_manual_locations %}
+          <div class="text-danger small mt-2">
+            <i class="bi bi-exclamation-triangle me-1"></i>{{ error_manual_locations }}
+          </div>
+        {% endif %}
+      </div>
+
+      <!-- Submit Button -->
+      <div class="col-12 text-center">
+        <div class="d-grid gap-2 d-md-block">
+          <button type="submit" class="btn btn-primary btn-lg px-5" id="calculate-btn">
+            <i class="bi bi-rocket-takeoff me-2"></i>Hitung Rute Optimal dengan AI
+          </button>
+        </div>
+        <div class="form-text mt-2">
+          <i class="bi bi-cpu me-1"></i>
+          Sistem AI akan menganalisis dan memberikan rute terbaik dalam beberapa detik
+        </div>
+      </div>
+
+      <input type="hidden" id="user_lat" name="user_lat" value="{{ request.form.user_lat or '' }}">
+      <input type="hidden" id="user_lon" name="user_lon" value="{{ request.form.user_lon or '' }}">
+    </form>
+  </div>
+</div>
+
+{% if best %}
+<!-- Results Section -->
+<div class="fade-in-up">
+  <!-- Statistics Cards -->
+  <div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+    <div class="col">
+      <div class="stat-card">
+        <h5><i class="bi bi-arrow-left-right me-2"></i>Total Jarak</h5>
+        <p>{{ total_dist }}</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="stat-card">
+        <h5><i class="bi bi-clock me-2"></i>Waktu Tempuh</h5>
+        <p>{{ total_travel_time }}</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="stat-card">
+        <h5><i class="bi bi-pin-map me-2"></i>Jumlah Destinasi</h5>
+        <p>{{ (best|length) - 1 if best else 0 }}</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Route Steps -->
+  <div class="card shadow-sm border-0 mb-5">
+    <div class="card-header">
+      <h4 class="mb-0">
+        <i class="bi bi-list-ol me-2"></i>Rute Perjalanan
+      </h4>
+    </div>
+    <div class="card-body">
+      <div class="route-display">
+        <div class="route-summary mb-3">
+          <div class="d-flex align-items-center justify-content-between">
+            <span class="text-muted small">
+              <i class="bi bi-info-circle me-1"></i>
+              Total {{ best|length }} titik • {{ total_travel_time }} • {{ total_dist }}
+            </span>
+            <span class="badge bg-primary">{{ (best|length) - 1 }} Destinasi</span>
+          </div>
+        </div>
+        
+        <div class="route-timeline">
+          {% for item in best %}
+          <div class="route-step">
+            <div class="route-marker">
+              {% if loop.index == 1 %}
+                <i class="bi bi-person-circle text-primary"></i>
+              {% else %}
+                <span class="route-number">{{ loop.index - 1 }}</span>
+              {% endif %}
+            </div>
+            <div class="route-content">
+              <div class="route-location">
+                {% if loop.index == 1 %}
+                  <strong class="text-primary">{{ item }}</strong>
+                  <small class="text-muted d-block">Lokasi Awal</small>
+                {% else %}
+                  <strong>{{ item }}</strong>
+                  <small class="text-muted d-block">Destinasi {{ loop.index - 1 }}</small>
+                {% endif %}
+              </div>
+            </div>
+            {% if not loop.last %}
+            <div class="route-arrow">
+              <i class="bi bi-arrow-down"></i>
+            </div>
+            {% endif %}
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Map Section -->
+  <div class="card shadow-sm border-0 mb-5">
+    <div class="card-header">
+      <h4 class="mb-0">
+        <i class="bi bi-map me-2"></i>Peta Rute
+      </h4>
+    </div>
+    <div class="card-body p-0">
+      <div class="map-container">
+        <iframe
+          src="{{ url_for('static', filename=map_file) }}?v={{ range(1, 1000) | random }}"
+          class="w-100 h-100"
+          style="border:none;"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+     <!-- Distance & Time Tables -->
+   <div class="row row-cols-1 row-cols-md-2 g-4">
+     <div class="col">
+       <div class="card shadow-sm border-0 table-container">
+         <div class="card-header">
+           <h5 class="mb-0 table-header">
+             <i class="bi bi-arrow-left-right"></i>Jarak Antar Titik (Km)
+           </h5>
+         </div>
+         <div class="card-body">
+           <div class="table-responsive">
+             {{ table_html|safe }}
+           </div>
+         </div>
+       </div>
+     </div>
+     <div class="col">
+       <div class="card shadow-sm border-0 table-container">
+         <div class="card-header">
+           <h5 class="mb-0 table-header">
+             <i class="bi bi-clock"></i>Waktu Antar Titik (Jam:Menit)
+           </h5>
+         </div>
+         <div class="card-body">
+           <div class="table-responsive">
+             {{ time_table_html|safe }}
+           </div>
+         </div>
+       </div>
+     </div>
+   </div>
+</div>
+{% endif %}
+
+<!-- Geolocation Error Modal -->
+<div class="modal fade" id="geoErrorModal" tabindex="-1" aria-labelledby="geoErrorModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="geoErrorModalLabel">
+          <i class="bi bi-exclamation-triangle-fill me-2"></i>Gagal Mendapatkan Lokasi
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p class="mb-0">
+          <i class="bi bi-info-circle me-2"></i>
+          Tidak dapat mendapatkan lokasi otomatis. Silakan pilih lokasi manual atau izinkan akses lokasi di browser Anda.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+          <i class="bi bi-x-circle me-2"></i>Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Enhanced JavaScript with better UX
+  const manual = document.getElementById('manual');
+  const auto = document.getElementById('automatic');
+  const mDiv = document.getElementById('manual_div');
+  const locationTip = document.getElementById('location-tip');
+  const selectedCount = document.getElementById('selected-count');
+  const selectAllBtn = document.getElementById('select-all');
+  const clearAllBtn = document.getElementById('clear-all');
+  const calculateBtn = document.getElementById('calculate-btn');
+
+  manual.addEventListener('change', () => {
+    mDiv.style.display = 'block';
+    mDiv.classList.add('fade-in-up');
+    locationTip.textContent = 'Pilih lokasi awal untuk memulai perjalanan wisata Anda';
+  });
+  
+  auto.addEventListener('change', () => {
+    mDiv.style.display = 'none';
+    const sel = document.getElementById('start_location');
+    if(sel) sel.value = '';
+    document.getElementById('user_lat').value = '';
+    document.getElementById('user_lon').value = '';
+    
+    if(navigator.geolocation) {
+      // Show loading state
+      const submitBtn = document.querySelector('button[type="submit"]');
+      const originalText = submitBtn.innerHTML;
+      submitBtn.innerHTML = '<span class="loading me-2"></span>Mendapatkan Lokasi...';
+      submitBtn.disabled = true;
+      
+      navigator.geolocation.getCurrentPosition(
+        pos => {
+          document.getElementById('user_lat').value = pos.coords.latitude;
+          document.getElementById('user_lon').value = pos.coords.longitude;
+          submitBtn.innerHTML = originalText;
+          submitBtn.disabled = false;
+          
+          // Show success notification
+          showNotification('Lokasi berhasil didapatkan!', 'success');
+        },
+        () => {
+          submitBtn.innerHTML = originalText;
+          submitBtn.disabled = false;
+          const modal = new bootstrap.Modal(document.getElementById('geoErrorModal'));
+          modal.show();
+        },
+        {enableHighAccuracy: true, timeout: 10000, maximumAge: 0}
+      );
+    }
+  });
+
+  // Notification function
+  function showNotification(message, type = 'info') {
+    const notification = document.createElement('div');
+    notification.className = `alert alert-${type} alert-dismissible fade show position-fixed`;
+    notification.style.cssText = 'top: 20px; right: 20px; z-index: 9999; min-width: 300px;';
+    notification.innerHTML = `
+      ${message}
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    `;
+    document.body.appendChild(notification);
+    
+    setTimeout(() => {
+      notification.remove();
+    }, 5000);
+  }
+
+  // Enhanced form validation
+  document.querySelector('form').addEventListener('submit', function(e) {
+    const checkboxes = document.querySelectorAll('input[name="manual_locations"]:checked');
+    if (checkboxes.length === 0) {
+      e.preventDefault();
+      showNotification('Pilih minimal satu destinasi wisata!', 'warning');
+    }
+  });
+
+  // Add animation to cards on scroll
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('fade-in-up');
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.card, .stat-card').forEach(card => {
+    observer.observe(card);
+  });
+
+  // Destination selection functionality
+  function updateSelectedCount() {
+    const checkboxes = document.querySelectorAll('.destination-checkbox:checked');
+    selectedCount.textContent = checkboxes.length;
+    
+    // Update button states
+    if (checkboxes.length > 0) {
+      calculateBtn.disabled = false;
+      calculateBtn.classList.remove('btn-secondary');
+      calculateBtn.classList.add('btn-primary');
+    } else {
+      calculateBtn.disabled = true;
+      calculateBtn.classList.remove('btn-primary');
+      calculateBtn.classList.add('btn-secondary');
+    }
+  }
+
+  // Select all destinations
+  selectAllBtn.addEventListener('click', () => {
+    document.querySelectorAll('.destination-checkbox').forEach(checkbox => {
+      checkbox.checked = true;
+    });
+    updateSelectedCount();
+    showNotification('Semua destinasi dipilih!', 'success');
+  });
+
+  // Clear all destinations
+  clearAllBtn.addEventListener('click', () => {
+    document.querySelectorAll('.destination-checkbox').forEach(checkbox => {
+      checkbox.checked = false;
+    });
+    updateSelectedCount();
+    showNotification('Semua destinasi dihapus!', 'info');
+  });
+
+  // Update count when checkboxes change
+  document.querySelectorAll('.destination-checkbox').forEach(checkbox => {
+    checkbox.addEventListener('change', updateSelectedCount);
+  });
+
+  // Initialize count
+  updateSelectedCount();
+
+  // Tips alert functionality
+  const tipsAlert = document.getElementById('tips-alert');
+  
+  // Check if user has previously dismissed the tips
+  if (localStorage.getItem('tips-dismissed') === 'true') {
+    tipsAlert.style.display = 'none';
+  }
+  
+  // Save state when tips is dismissed
+  tipsAlert.addEventListener('closed.bs.alert', function () {
+    localStorage.setItem('tips-dismissed', 'true');
+  });
+
+  // Enhanced form validation
+  document.querySelector('form').addEventListener('submit', function(e) {
+    const checkboxes = document.querySelectorAll('input[name="manual_locations"]:checked');
+    if (checkboxes.length < 1) {
+      e.preventDefault();
+      showNotification('Pilih minimal 1 destinasi wisata untuk mendapatkan rute optimal!', 'warning');
+      return;
+    }
+    
+    // Show loading state
+    calculateBtn.innerHTML = '<span class="loading me-2"></span>AI sedang menghitung rute...';
+    calculateBtn.disabled = true;
+  });
+
+  window.addEventListener('message', e => {
+    if(e.data?.lat !== undefined) {
+      document.getElementById('user_lat').value = e.data.lat;
+      document.getElementById('user_lon').value = e.data.lng;
+      auto.checked = true;
+      mDiv.style.display = 'none';
+      showNotification('Lokasi dari peta berhasil dipilih!', 'success');
+    }
+  });
+</script>
+{% endblock %}

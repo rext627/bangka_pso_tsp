@@ -1,0 +1,681 @@
+2025-08-20 07:25:56,686 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3000
+ * Running on http://192.168.70.202:3000
+2025-08-20 07:25:56,686 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-20 07:25:56,687 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 07:25:57,787 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 07:25:57,796 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 07:26:04,385 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:26:04] "GET / HTTP/1.1" 200 -
+2025-08-20 07:26:45,409 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:26:45] "GET / HTTP/1.1" 200 -
+2025-08-20 07:27:04,064 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:27:04] "GET / HTTP/1.1" 200 -
+2025-08-20 07:27:04,179 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:27:04] "GET /static/style.css HTTP/1.1" 200 -
+2025-08-20 07:27:04,543 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:27:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-20 07:27:13,119 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:27:13] "POST / HTTP/1.1" 200 -
+2025-08-20 07:27:13,167 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:27:13] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 07:27:13,172 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:27:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 07:30:09,246 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:30:09] "POST / HTTP/1.1" 200 -
+2025-08-20 07:30:09,319 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:30:09] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 07:30:09,331 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:30:09] "GET /static/style.css HTTP/1.1" 200 -
+2025-08-20 07:32:22,089 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:32:22] "GET / HTTP/1.1" 200 -
+2025-08-20 07:32:25,937 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:32:25] "GET / HTTP/1.1" 200 -
+2025-08-20 07:32:26,003 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:32:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 07:32:57,346 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:32:57] "POST / HTTP/1.1" 200 -
+2025-08-20 07:32:57,423 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:32:57] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 07:32:57,439 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:32:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 07:35:12,121 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:12] "POST / HTTP/1.1" 200 -
+2025-08-20 07:35:12,210 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:12] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 07:35:12,222 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:12] "GET /static/style.css HTTP/1.1" 200 -
+2025-08-20 07:35:15,876 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:15] "POST / HTTP/1.1" 200 -
+2025-08-20 07:35:15,911 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:15] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 07:35:15,928 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 07:35:37,863 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:37] "POST / HTTP/1.1" 200 -
+2025-08-20 07:35:37,904 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 07:35:37,905 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:37] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 07:35:52,864 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:52] "POST / HTTP/1.1" 200 -
+2025-08-20 07:35:52,910 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:52] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 07:35:52,910 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:35:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 07:37:44,981 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:37:44] "POST / HTTP/1.1" 200 -
+2025-08-20 07:37:45,063 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:37:45] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 07:37:45,089 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:37:45] "GET /static/style.css HTTP/1.1" 200 -
+2025-08-20 07:38:15,903 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:38:15] "POST / HTTP/1.1" 200 -
+2025-08-20 07:38:15,943 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:38:15] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 07:38:15,949 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:38:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 07:52:37,001 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:52:37] "GET / HTTP/1.1" 200 -
+2025-08-20 07:52:37,061 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 07:52:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 08:01:54,161 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:01:54] "POST / HTTP/1.1" 200 -
+2025-08-20 08:01:54,238 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:01:54] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:01:54,250 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:01:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 08:02:25,167 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:02:25] "POST / HTTP/1.1" 200 -
+2025-08-20 08:02:25,272 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:02:25] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:02:25,283 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:02:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 08:02:51,188 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:02:51] "POST / HTTP/1.1" 200 -
+2025-08-20 08:02:51,267 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:02:51] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:02:51,274 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:02:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 08:03:30,519 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:03:30] "POST / HTTP/1.1" 200 -
+2025-08-20 08:03:30,904 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:03:30] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:03:30,910 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:03:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 08:04:03,798 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:04:03] "POST / HTTP/1.1" 200 -
+2025-08-20 08:04:04,039 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:04:04] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:04:04,040 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:04:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 08:06:20,769 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:06:20] "POST / HTTP/1.1" 200 -
+2025-08-20 08:06:20,869 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:06:20] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:06:20,887 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:06:20] "GET /static/style.css HTTP/1.1" 200 -
+2025-08-20 08:06:21,305 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:06:21] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-20 08:07:34,778 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:07:34] "POST / HTTP/1.1" 200 -
+2025-08-20 08:07:34,846 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:07:34] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:07:34,866 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:07:34] "GET /static/style.css HTTP/1.1" 200 -
+2025-08-20 08:07:45,120 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:07:45] "POST / HTTP/1.1" 200 -
+2025-08-20 08:07:45,181 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:07:45] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:07:45,181 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:07:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-20 08:09:02,957 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:09:02] "POST / HTTP/1.1" 200 -
+2025-08-20 08:09:03,036 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:09:03] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:09:03,055 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:09:03] "GET /static/style.css HTTP/1.1" 200 -
+2025-08-20 08:09:57,718 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:09:57] "GET / HTTP/1.1" 200 -
+2025-08-20 08:10:13,974 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:10:13] "GET / HTTP/1.1" 200 -
+2025-08-20 08:10:14,062 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:10:14] "GET /static/style.css?v=2.0 HTTP/1.1" 200 -
+2025-08-20 08:10:14,502 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:10:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-20 08:10:28,384 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:10:28] "POST / HTTP/1.1" 200 -
+2025-08-20 08:10:28,466 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:10:28] "[36mGET /static/style.css?v=2.0 HTTP/1.1[0m" 304 -
+2025-08-20 08:10:28,467 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:10:28] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:10:49,304 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:10:49] "POST / HTTP/1.1" 200 -
+2025-08-20 08:10:49,401 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:10:49] "[36mGET /static/style.css?v=2.0 HTTP/1.1[0m" 304 -
+2025-08-20 08:10:49,402 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:10:49] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:11:25,152 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:11:25] "POST / HTTP/1.1" 200 -
+2025-08-20 08:11:25,315 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:11:25] "GET /static/style.css?v=2.0 HTTP/1.1" 200 -
+2025-08-20 08:11:25,318 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:11:25] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:11:49,063 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:11:49] "POST / HTTP/1.1" 200 -
+2025-08-20 08:11:49,175 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:11:49] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:11:49,175 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:11:49] "GET /static/style.css?v=2.1 HTTP/1.1" 200 -
+2025-08-20 08:11:49,575 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:11:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-20 08:11:57,382 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:11:57] "POST / HTTP/1.1" 200 -
+2025-08-20 08:11:57,541 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:11:57] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 08:11:57,541 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:11:57] "GET /static/style.css?v=2.1 HTTP/1.1" 200 -
+2025-08-20 08:11:58,064 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 08:11:58] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-20 09:16:57,854 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:16:57] "GET / HTTP/1.1" 200 -
+2025-08-20 09:16:57,966 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:16:57] "GET /static/style.css?v=2.2 HTTP/1.1" 200 -
+2025-08-20 09:17:10,418 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:17:10] "POST / HTTP/1.1" 200 -
+2025-08-20 09:17:10,491 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:17:10] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:17:10,494 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:17:10] "[36mGET /static/style.css?v=2.2 HTTP/1.1[0m" 304 -
+2025-08-20 09:20:52,970 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:20:52] "POST / HTTP/1.1" 200 -
+2025-08-20 09:20:53,069 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:20:53] "GET /static/style.css?v=2.3 HTTP/1.1" 200 -
+2025-08-20 09:20:53,072 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:20:53] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:25:17,538 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:25:17] "POST / HTTP/1.1" 200 -
+2025-08-20 09:25:17,629 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:25:17] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:25:17,630 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:25:17] "[36mGET /static/style.css?v=2.3 HTTP/1.1[0m" 304 -
+2025-08-20 09:25:32,613 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:25:32] "POST / HTTP/1.1" 200 -
+2025-08-20 09:25:32,691 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:25:32] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:25:32,691 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:25:32] "GET /static/style.css?v=2.3 HTTP/1.1" 200 -
+2025-08-20 09:26:20,433 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:26:20] "POST / HTTP/1.1" 200 -
+2025-08-20 09:26:20,506 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:26:20] "GET /static/style.css?v=2.4 HTTP/1.1" 200 -
+2025-08-20 09:26:20,507 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:26:20] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:26:40,251 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:26:40] "POST / HTTP/1.1" 200 -
+2025-08-20 09:26:40,309 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:26:40] "[36mGET /static/style.css?v=2.4 HTTP/1.1[0m" 304 -
+2025-08-20 09:26:40,316 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:26:40] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:26:56,732 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:26:56] "POST / HTTP/1.1" 200 -
+2025-08-20 09:26:56,809 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:26:56] "[36mGET /static/style.css?v=2.4 HTTP/1.1[0m" 304 -
+2025-08-20 09:26:56,810 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:26:56] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:27:44,689 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:27:44] "POST / HTTP/1.1" 200 -
+2025-08-20 09:28:09,902 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:28:09] "POST / HTTP/1.1" 200 -
+2025-08-20 09:28:09,997 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:28:09] "[36mGET /static/style.css?v=2.4 HTTP/1.1[0m" 304 -
+2025-08-20 09:28:10,006 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:28:10] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:28:37,079 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:28:37] "POST / HTTP/1.1" 200 -
+2025-08-20 09:28:37,149 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:28:37] "[36mGET /static/style.css?v=2.4 HTTP/1.1[0m" 304 -
+2025-08-20 09:28:37,149 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:28:37] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:31:24,872 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:31:24] "POST / HTTP/1.1" 200 -
+2025-08-20 09:31:25,153 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:31:25] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:31:25,159 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:31:25] "[36mGET /static/style.css?v=2.4 HTTP/1.1[0m" 304 -
+2025-08-20 09:31:53,277 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:31:53] "POST / HTTP/1.1" 200 -
+2025-08-20 09:31:53,459 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:31:53] "[36mGET /static/style.css?v=2.4 HTTP/1.1[0m" 304 -
+2025-08-20 09:31:53,461 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:31:53] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:36:35,182 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:36:35] "POST / HTTP/1.1" 200 -
+2025-08-20 09:36:35,301 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:36:35] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:36:35,325 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:36:35] "[36mGET /static/style.css?v=2.4 HTTP/1.1[0m" 304 -
+2025-08-20 09:37:01,987 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:37:01] "POST / HTTP/1.1" 200 -
+2025-08-20 09:37:02,032 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:37:02] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:37:02,036 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:37:02] "[36mGET /static/style.css?v=2.4 HTTP/1.1[0m" 304 -
+2025-08-20 09:38:18,521 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:38:18] "POST / HTTP/1.1" 200 -
+2025-08-20 09:38:18,639 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:38:18] "[36mGET /static/style.css?v=2.4 HTTP/1.1[0m" 304 -
+2025-08-20 09:38:18,639 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:38:18] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:38:40,955 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:38:40] "POST / HTTP/1.1" 200 -
+2025-08-20 09:38:41,031 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:38:41] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:38:41,031 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:38:41] "GET /static/style.css?v=2.4 HTTP/1.1" 200 -
+2025-08-20 09:38:42,031 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:38:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-20 09:39:13,160 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:39:13] "POST / HTTP/1.1" 200 -
+2025-08-20 09:39:13,209 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:39:13] "[36mGET /static/style.css?v=2.4 HTTP/1.1[0m" 304 -
+2025-08-20 09:39:13,209 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:39:13] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:41:45,126 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:41:45] "POST / HTTP/1.1" 200 -
+2025-08-20 09:41:45,450 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:41:45] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:41:45,451 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:41:45] "GET /static/style.css?v=2.5 HTTP/1.1" 200 -
+2025-08-20 09:41:51,552 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:41:51] "POST / HTTP/1.1" 200 -
+2025-08-20 09:41:51,610 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:41:51] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:41:51,612 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:41:51] "[36mGET /static/style.css?v=2.5 HTTP/1.1[0m" 304 -
+2025-08-20 09:43:13,384 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:43:13] "POST / HTTP/1.1" 200 -
+2025-08-20 09:43:13,479 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:43:13] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:43:13,480 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:43:13] "GET /static/style.css?v=2.6 HTTP/1.1" 200 -
+2025-08-20 09:44:37,824 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:44:37] "POST / HTTP/1.1" 200 -
+2025-08-20 09:44:37,905 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:44:37] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:44:37,905 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:44:37] "GET /static/style.css?v=2.6 HTTP/1.1" 200 -
+2025-08-20 09:45:00,223 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:45:00] "POST / HTTP/1.1" 200 -
+2025-08-20 09:45:00,275 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:45:00] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:45:00,277 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:45:00] "[36mGET /static/style.css?v=2.6 HTTP/1.1[0m" 304 -
+2025-08-20 09:46:57,791 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:46:57] "POST / HTTP/1.1" 200 -
+2025-08-20 09:46:57,897 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:46:57] "GET /static/style.css?v=2.6 HTTP/1.1" 200 -
+2025-08-20 09:46:57,908 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:46:57] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:47:12,293 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:47:12] "POST / HTTP/1.1" 200 -
+2025-08-20 09:47:12,349 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:47:12] "[36mGET /static/style.css?v=2.6 HTTP/1.1[0m" 304 -
+2025-08-20 09:47:12,350 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:47:12] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:47:22,855 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:47:22] "POST / HTTP/1.1" 200 -
+2025-08-20 09:47:22,901 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:47:22] "GET /static/style.css?v=2.7 HTTP/1.1" 200 -
+2025-08-20 09:47:22,901 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:47:22] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:48:00,491 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:48:00] "POST / HTTP/1.1" 200 -
+2025-08-20 09:48:00,549 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:48:00] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:48:00,550 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:48:00] "GET /static/style.css?v=2.7 HTTP/1.1" 200 -
+2025-08-20 09:48:23,043 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:48:23] "POST / HTTP/1.1" 200 -
+2025-08-20 09:48:23,100 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:48:23] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:48:23,101 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:48:23] "GET /static/style.css?v=2.7 HTTP/1.1" 200 -
+2025-08-20 09:49:00,327 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:49:00] "POST / HTTP/1.1" 200 -
+2025-08-20 09:49:00,384 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:49:00] "GET /static/style.css?v=2.8 HTTP/1.1" 200 -
+2025-08-20 09:49:00,384 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:49:00] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:50:15,492 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:50:15] "POST / HTTP/1.1" 200 -
+2025-08-20 09:50:15,550 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:50:15] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:50:15,550 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:50:15] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:50:33,520 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:50:33] "POST / HTTP/1.1" 200 -
+2025-08-20 09:50:33,597 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:50:33] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:50:33,597 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:50:33] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:50:54,103 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:50:54] "POST / HTTP/1.1" 200 -
+2025-08-20 09:50:54,147 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:50:54] "GET /static/style.css?v=2.8 HTTP/1.1" 200 -
+2025-08-20 09:50:54,147 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:50:54] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:51:16,617 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:51:16] "POST / HTTP/1.1" 200 -
+2025-08-20 09:51:16,703 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:51:16] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:51:16,722 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:51:16] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:52:36,977 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 09:52:37,357 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 09:52:39,507 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 09:52:39,549 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 09:52:43,789 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:52:43] "POST / HTTP/1.1" 200 -
+2025-08-20 09:52:43,875 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:52:43] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:52:43,875 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:52:43] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:53:48,439 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 09:53:48,772 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 09:53:50,772 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 09:53:50,786 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 09:53:59,880 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:53:59] "POST / HTTP/1.1" 200 -
+2025-08-20 09:53:59,949 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:53:59] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:53:59,950 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:53:59] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:54:08,409 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:54:08] "POST / HTTP/1.1" 200 -
+2025-08-20 09:54:08,470 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:54:08] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:54:08,471 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:54:08] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:55:49,697 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 09:55:49,976 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 09:55:51,661 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 09:55:51,674 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 09:56:03,150 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 09:56:03,450 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 09:56:05,006 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 09:56:05,015 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 09:56:06,532 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:06] "GET / HTTP/1.1" 200 -
+2025-08-20 09:56:06,587 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:06] "GET /static/style.css?v=2.8 HTTP/1.1" 200 -
+2025-08-20 09:56:15,906 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:15] "POST / HTTP/1.1" 200 -
+2025-08-20 09:56:15,941 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:15] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:56:18,369 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:18] "POST / HTTP/1.1" 200 -
+2025-08-20 09:56:18,396 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:18] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:56:24,587 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:24] "POST / HTTP/1.1" 200 -
+2025-08-20 09:56:24,614 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:24] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:56:24,615 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:24] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:56:44,108 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:44] "POST / HTTP/1.1" 200 -
+2025-08-20 09:56:44,157 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:44] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:56:44,157 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:56:44] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:58:56,695 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:58:56] "POST / HTTP/1.1" 200 -
+2025-08-20 09:58:56,772 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:58:56] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:58:56,772 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:58:56] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 09:59:45,040 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 09:59:45,378 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 09:59:47,091 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 09:59:47,104 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 09:59:49,127 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 09:59:49,315 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 09:59:50,696 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 09:59:50,703 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 09:59:54,052 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:59:54] "POST / HTTP/1.1" 200 -
+2025-08-20 09:59:54,103 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:59:54] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 09:59:54,104 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 09:59:54] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:00:27,935 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:00:27] "POST / HTTP/1.1" 200 -
+2025-08-20 10:00:27,988 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:00:27] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:00:27,989 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:00:27] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:05:22,408 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:05:22,749 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:05:24,337 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:05:24,346 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:05:39,550 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:05:39,790 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:05:41,209 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:05:41,218 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:06:02,034 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:06:02] "POST / HTTP/1.1" 200 -
+2025-08-20 10:06:02,179 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:06:02] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:06:02,184 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:06:02] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:06:57,889 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:06:57] "POST / HTTP/1.1" 200 -
+2025-08-20 10:06:57,950 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:06:57] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:06:57,951 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:06:57] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:08:41,179 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:08:41,462 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:08:43,219 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:08:43,236 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:08:53,366 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:08:53,559 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:08:55,145 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:08:55,155 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:09:14,566 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:09:14] "POST / HTTP/1.1" 200 -
+2025-08-20 10:09:14,684 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:09:14] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:09:14,685 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:09:14] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:10:38,783 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:10:39,085 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:10:41,432 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:10:41,445 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:10:45,237 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:10:45] "POST / HTTP/1.1" 200 -
+2025-08-20 10:10:45,359 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:10:45] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:10:45,360 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:10:45] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:11:32,348 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:11:32,645 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:11:34,707 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:11:34,719 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:11:39,265 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:11:39] "POST / HTTP/1.1" 200 -
+2025-08-20 10:11:39,407 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:11:39] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:11:39,408 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:11:39] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:12:05,088 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:12:05,643 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:12:07,467 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:12:07,481 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:12:13,622 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:12:13] "POST / HTTP/1.1" 200 -
+2025-08-20 10:12:13,723 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:12:13] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:12:13,723 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:12:13] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:12:22,731 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:12:22,994 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:12:24,865 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:12:24,887 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:12:29,093 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:12:29] "POST / HTTP/1.1" 200 -
+2025-08-20 10:12:29,165 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:12:29] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:12:29,165 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:12:29] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:12:54,516 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:12:54,832 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:12:56,942 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:12:56,963 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:13:00,751 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:13:00] "POST / HTTP/1.1" 200 -
+2025-08-20 10:13:00,850 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:13:00] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:13:00,867 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:13:00] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:13:03,066 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:13:03,281 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:13:05,624 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:13:05,636 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:14:05,588 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:14:06,058 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:14:08,372 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:14:08,401 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:14:14,348 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:14] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-20 10:14:14,490 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:14] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-08-20 10:14:14,490 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:14] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-08-20 10:14:14,556 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:14] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=QK7Pw9NpF98Zgjz3bKVn HTTP/1.1" 200 -
+2025-08-20 10:14:14,578 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:14] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-08-20 10:14:31,508 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:31] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-20 10:14:31,742 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:31] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-20 10:14:31,742 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:31] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-20 10:14:31,823 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:31] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=QK7Pw9NpF98Zgjz3bKVn HTTP/1.1[0m" 304 -
+2025-08-20 10:14:31,891 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:31] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-20 10:14:42,989 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:14:43,285 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:14:45,175 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:14:45,184 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:14:50,769 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:50] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-20 10:14:50,886 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:50] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-20 10:14:50,886 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:50] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-20 10:14:50,923 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:50] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=653YtWwA5eej1R6WJEwg HTTP/1.1" 200 -
+2025-08-20 10:14:50,944 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:14:50] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-20 10:14:58,415 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:14:58,802 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:15:00,563 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:15:00,576 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:15:10,171 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:10] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-20 10:15:10,226 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:10] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-20 10:15:10,226 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:10] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-20 10:15:10,236 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:10] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=HWQgeEas5TR5dM2VM9nq HTTP/1.1" 200 -
+2025-08-20 10:15:10,248 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:10] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-20 10:15:24,100 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:24] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-20 10:15:24,143 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:24] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-20 10:15:24,144 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:24] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-20 10:15:24,154 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:24] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=HWQgeEas5TR5dM2VM9nq HTTP/1.1[0m" 304 -
+2025-08-20 10:15:24,166 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:24] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-20 10:15:35,080 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:15:35,557 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:15:38,171 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:15:38,206 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:15:41,300 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:41] "POST / HTTP/1.1" 200 -
+2025-08-20 10:15:41,431 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:41] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:15:41,476 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:15:41] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:15:57,539 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:15:57,966 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:15:59,761 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:15:59,770 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:16:01,223 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:16:01] "POST / HTTP/1.1" 200 -
+2025-08-20 10:16:01,304 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:16:01] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:16:01,305 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:16:01] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:16:46,685 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:16:47,141 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:16:48,888 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:16:48,900 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:16:51,715 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:16:51] "POST / HTTP/1.1" 200 -
+2025-08-20 10:16:51,817 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:16:51] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:16:51,817 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:16:51] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:17:06,160 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/src/visualize.py', reloading
+2025-08-20 10:17:06,494 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 10:17:08,631 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 10:17:08,648 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 10:17:10,084 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:17:10] "POST / HTTP/1.1" 200 -
+2025-08-20 10:17:10,172 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:17:10] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:17:10,172 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:17:10] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:18:26,150 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:18:26] "POST / HTTP/1.1" 200 -
+2025-08-20 10:18:26,272 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:18:26] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:18:26,281 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:18:26] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:20:26,629 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:20:26] "POST / HTTP/1.1" 200 -
+2025-08-20 10:20:26,722 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:20:26] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:20:26,729 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:20:26] "GET /static/style.css?v=2.8 HTTP/1.1" 200 -
+2025-08-20 10:20:42,998 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:20:42] "POST / HTTP/1.1" 200 -
+2025-08-20 10:20:43,043 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:20:43] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:20:43,048 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:20:43] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:21:36,477 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:21:36] "POST / HTTP/1.1" 200 -
+2025-08-20 10:21:36,528 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:21:36] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:21:36,533 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:21:36] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:21:55,125 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:21:55] "POST / HTTP/1.1" 200 -
+2025-08-20 10:21:55,199 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:21:55] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:21:55,206 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:21:55] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:23:04,700 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:23:04] "POST / HTTP/1.1" 200 -
+2025-08-20 10:23:04,809 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:23:04] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:23:04,825 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:23:04] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:23:58,720 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:23:58] "POST / HTTP/1.1" 200 -
+2025-08-20 10:23:58,831 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:23:58] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:23:58,832 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:23:58] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:24:09,526 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:24:09] "POST / HTTP/1.1" 200 -
+2025-08-20 10:24:09,570 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:24:09] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:24:09,571 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:24:09] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:25:34,775 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:25:34] "POST / HTTP/1.1" 200 -
+2025-08-20 10:25:34,929 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:25:34] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:25:34,930 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:25:34] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:27:38,514 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:27:38] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-20 10:27:38,637 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:27:38] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-20 10:27:38,637 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:27:38] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-20 10:27:38,661 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:27:38] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=NOYN9w6zA2E0nIaxxXRl HTTP/1.1" 200 -
+2025-08-20 10:27:38,702 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:27:38] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-20 10:28:01,717 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:28:01] "POST / HTTP/1.1" 200 -
+2025-08-20 10:28:01,784 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:28:01] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:28:01,786 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:28:01] "GET /static/style.css?v=2.8 HTTP/1.1" 200 -
+2025-08-20 10:29:57,088 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:29:57] "POST / HTTP/1.1" 200 -
+2025-08-20 10:29:57,182 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:29:57] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:29:57,187 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:29:57] "GET /static/style.css?v=2.8 HTTP/1.1" 200 -
+2025-08-20 10:30:33,523 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:30:33] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-20 10:30:33,670 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:30:33] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-20 10:30:33,670 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:30:33] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-20 10:30:33,756 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:30:33] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=NOYN9w6zA2E0nIaxxXRl HTTP/1.1[0m" 304 -
+2025-08-20 10:30:33,808 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:30:33] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-20 10:31:00,198 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:31:00] "POST / HTTP/1.1" 200 -
+2025-08-20 10:31:00,310 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:31:00] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:31:00,321 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:31:00] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:31:22,061 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:31:22] "POST / HTTP/1.1" 200 -
+2025-08-20 10:31:22,145 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:31:22] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:31:22,147 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:31:22] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:32:16,546 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:32:16] "POST / HTTP/1.1" 200 -
+2025-08-20 10:32:16,688 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:32:16] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:32:16,688 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:32:16] "GET /static/style.css?v=2.8 HTTP/1.1" 200 -
+2025-08-20 10:32:55,027 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:32:55] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-20 10:40:40,407 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:40:40] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-20 10:40:40,653 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:40:40] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-20 10:40:40,654 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:40:40] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-20 10:40:40,759 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:40:40] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=NOYN9w6zA2E0nIaxxXRl HTTP/1.1[0m" 304 -
+2025-08-20 10:40:40,781 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:40:40] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-20 10:41:29,929 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:41:29] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-20 10:41:30,093 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:41:30] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-20 10:41:30,097 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:41:30] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-20 10:41:30,142 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:41:30] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=NOYN9w6zA2E0nIaxxXRl HTTP/1.1[0m" 304 -
+2025-08-20 10:41:30,164 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:41:30] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-20 10:41:50,523 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:41:50] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-20 10:41:50,592 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:41:50] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-20 10:41:50,593 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:41:50] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-20 10:41:50,626 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:41:50] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=NOYN9w6zA2E0nIaxxXRl HTTP/1.1[0m" 304 -
+2025-08-20 10:41:50,650 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:41:50] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-20 10:42:53,553 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:42:53] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-20 10:42:53,628 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:42:53] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-20 10:42:53,629 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:42:53] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-20 10:42:53,648 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:42:53] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=NOYN9w6zA2E0nIaxxXRl HTTP/1.1[0m" 304 -
+2025-08-20 10:42:53,672 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:42:53] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-20 10:43:17,101 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:43:17] "GET / HTTP/1.1" 200 -
+2025-08-20 10:43:17,153 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:43:17] "GET /static/style.css?v=2.8 HTTP/1.1" 200 -
+2025-08-20 10:44:13,257 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:44:13] "GET / HTTP/1.1" 200 -
+2025-08-20 10:44:13,333 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:44:13] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 10:44:30,316 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:44:30] "GET / HTTP/1.1" 200 -
+2025-08-20 10:44:30,360 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:44:30] "GET /static/style.css?v=2.8 HTTP/1.1" 200 -
+2025-08-20 10:44:50,778 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:44:50] "POST / HTTP/1.1" 200 -
+2025-08-20 10:44:50,831 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:44:50] "GET /static/style.css?v=2.8 HTTP/1.1" 200 -
+2025-08-20 10:44:50,831 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:44:50] "GET /static/route_map.html HTTP/1.1" 200 -
+2025-08-20 10:55:14,327 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:55:14] "GET / HTTP/1.1" 200 -
+2025-08-20 10:55:14,469 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 10:55:14] "[36mGET /static/style.css?v=2.8 HTTP/1.1[0m" 304 -
+2025-08-20 11:08:07,851 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 11:08:08,386 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 11:08:10,091 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 11:08:10,102 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 11:11:07,609 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/app/__init__.py', reloading
+2025-08-20 11:11:07,901 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 11:11:09,489 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 11:11:09,503 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 11:11:20,657 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/app/__init__.py', reloading
+2025-08-20 11:11:20,911 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 11:11:22,300 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 11:11:22,309 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 11:12:42,661 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/app/__init__.py', reloading
+2025-08-20 11:12:42,975 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 11:12:44,612 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 11:12:44,628 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 11:12:55,758 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/app/__init__.py', reloading
+2025-08-20 11:12:56,061 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 11:12:57,502 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 11:12:57,511 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 11:17:53,187 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 11:17:53,488 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 11:17:55,444 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 11:17:55,468 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:45:16,653 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:45:17,329 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:45:24,154 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:45:24,193 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:45:28,284 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/app/__init__.py', reloading
+2025-08-20 12:45:28,571 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:45:30,457 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:45:30,469 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:45:31,517 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/app/__init__.py', reloading
+2025-08-20 12:45:31,800 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:45:34,168 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:45:34,192 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:45:38,402 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:45:38,682 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:45:40,266 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:45:40,304 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:47:30,095 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:47:30,482 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:47:33,630 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:47:33,666 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:48:50,754 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:48:51,187 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:48:52,986 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:48:53,003 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:48:58,076 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:48:58,314 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:48:59,914 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:48:59,935 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:55:43,609 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:55:44,270 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:55:46,437 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:55:46,457 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:55:53,591 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:55:53,872 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:55:56,191 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:55:56,221 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:56:07,485 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:56:07,833 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:56:10,380 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:56:10,396 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:56:47,044 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:56:47,763 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:56:50,829 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:56:50,865 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:56:59,197 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:56:59,563 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:57:01,051 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:57:01,065 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:57:08,327 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:57:08,639 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:57:10,738 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:57:10,757 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:57:22,898 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:57:23,143 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:57:24,560 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:57:24,569 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:57:34,038 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:57:36,120 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:57:39,149 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:57:39,166 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 12:59:53,223 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 12:59:53,619 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 12:59:55,757 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 12:59:55,788 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 13:00:04,016 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/test_app.py', reloading
+2025-08-20 13:00:04,309 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 13:00:06,091 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 13:00:06,101 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 13:00:07,139 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 13:00:07,450 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 13:00:09,016 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 13:00:09,036 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 13:00:27,502 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi_simple.py', reloading
+2025-08-20 13:00:27,810 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 13:00:29,287 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 13:00:29,300 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 13:00:35,493 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi_simple.py', reloading
+2025-08-20 13:00:35,871 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 13:00:37,367 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 13:00:37,376 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 13:00:40,606 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi_simple.py', reloading
+2025-08-20 13:00:40,957 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 13:00:42,460 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 13:00:42,468 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 13:55:59,414 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 13:56:00,026 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 13:56:02,065 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 13:56:02,085 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 13:56:39,562 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 13:56:39,805 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 13:56:41,539 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 13:56:41,557 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 14:01:28,993 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-20 14:01:29,383 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 14:01:31,585 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 14:01:31,673 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 14:01:46,888 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/debug.py', reloading
+2025-08-20 14:01:47,095 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 14:01:48,550 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 14:01:48,557 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-20 14:02:13,882 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/debug.py', reloading
+2025-08-20 14:02:14,108 - werkzeug - INFO -  * Restarting with stat
+2025-08-20 14:02:15,458 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 14:02:15,466 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-25 15:52:31,554 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.70.202:8000
+2025-08-25 15:52:31,554 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-25 15:52:31,555 - werkzeug - INFO -  * Restarting with stat
+2025-08-25 15:52:32,732 - werkzeug - WARNING -  * Debugger is active!
+2025-08-25 15:52:32,742 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-25 15:52:59,201 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.70.202:8000
+2025-08-25 15:52:59,201 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-25 15:52:59,202 - werkzeug - INFO -  * Restarting with stat
+2025-08-25 15:53:00,792 - werkzeug - WARNING -  * Debugger is active!
+2025-08-25 15:53:00,818 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-08-25 15:53:18,365 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:18] "GET / HTTP/1.1" 200 -
+2025-08-25 15:53:18,474 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:18] "GET /static/style.css?v=2.9 HTTP/1.1" 200 -
+2025-08-25 15:53:18,837 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-25 15:53:31,117 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:31] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-25 15:53:31,149 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:31] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-08-25 15:53:31,150 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:31] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-08-25 15:53:31,160 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:31] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=bQGC6FAKNX1yaDYxfzJi HTTP/1.1" 200 -
+2025-08-25 15:53:31,192 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:31] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-08-25 15:53:45,327 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:45] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-08-25 15:53:45,415 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:45] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-25 15:53:45,415 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:45] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-25 15:53:45,438 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:45] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=bQGC6FAKNX1yaDYxfzJi HTTP/1.1[0m" 304 -
+2025-08-25 15:53:45,469 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:53:45] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-25 15:54:23,702 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:54:23] "GET / HTTP/1.1" 200 -
+2025-08-25 15:54:23,785 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:54:23] "[36mGET /static/style.css?v=2.9 HTTP/1.1[0m" 304 -
+2025-08-25 15:54:30,278 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:54:30] "POST / HTTP/1.1" 200 -
+2025-08-25 15:54:30,381 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:54:30] "GET /static/route_map_1756112068.html?v=56 HTTP/1.1" 200 -
+2025-08-25 15:54:30,381 - werkzeug - INFO - 127.0.0.1 - - [25/Aug/2025 15:54:30] "[36mGET /static/style.css?v=2.9 HTTP/1.1[0m" 304 -
+2025-08-25 15:55:23,925 - werkzeug - INFO -  * Detected change in '/Users/fadelrazsiah/Documents/Code/web/Project/bangka-tsp-pso/passenger_wsgi.py', reloading
+2025-08-25 15:55:24,372 - werkzeug - INFO -  * Restarting with stat
+2025-08-25 15:55:26,228 - werkzeug - WARNING -  * Debugger is active!
+2025-08-25 15:55:26,237 - werkzeug - INFO -  * Debugger PIN: 121-001-491
+2025-09-11 00:01:25,962 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3000
+ * Running on http://192.168.1.2:3000
+2025-09-11 00:01:25,963 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-11 00:01:25,988 - werkzeug - INFO -  * Restarting with stat
+2025-09-11 00:01:29,127 - werkzeug - WARNING -  * Debugger is active!
+2025-09-11 00:01:29,130 - werkzeug - INFO -  * Debugger PIN: 104-999-484
+2025-09-11 00:01:34,749 - werkzeug - INFO - 127.0.0.1 - - [11/Sep/2025 00:01:34] "GET / HTTP/1.1" 200 -
+2025-09-11 00:01:35,310 - werkzeug - INFO - 127.0.0.1 - - [11/Sep/2025 00:01:35] "GET /static/style.css?v=2.9 HTTP/1.1" 200 -
+2025-09-11 00:01:35,642 - werkzeug - INFO - 127.0.0.1 - - [11/Sep/2025 00:01:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-11 00:01:55,974 - werkzeug - INFO - 127.0.0.1 - - [11/Sep/2025 00:01:55] "POST / HTTP/1.1" 200 -
+2025-09-11 00:01:56,033 - werkzeug - INFO - 127.0.0.1 - - [11/Sep/2025 00:01:56] "[36mGET /static/style.css?v=2.9 HTTP/1.1[0m" 304 -
+2025-09-11 00:01:56,256 - werkzeug - INFO - 127.0.0.1 - - [11/Sep/2025 00:01:56] "GET /static/route_map_1757523711.html?v=537 HTTP/1.1" 200 -
+2025-09-11 23:18:26,611 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3000
+ * Running on http://192.168.1.2:3000
+2025-09-11 23:18:26,612 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-11 23:18:26,615 - werkzeug - INFO -  * Restarting with stat
+2025-09-11 23:18:29,453 - werkzeug - WARNING -  * Debugger is active!
+2025-09-11 23:18:29,458 - werkzeug - INFO -  * Debugger PIN: 127-891-106
+2025-09-11 23:18:32,580 - werkzeug - INFO - 127.0.0.1 - - [11/Sep/2025 23:18:32] "GET / HTTP/1.1" 200 -
+2025-09-11 23:18:32,951 - werkzeug - INFO - 127.0.0.1 - - [11/Sep/2025 23:18:32] "[36mGET /static/style.css?v=2.9 HTTP/1.1[0m" 304 -
+2025-09-11 23:18:33,131 - werkzeug - INFO - 127.0.0.1 - - [11/Sep/2025 23:18:33] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-16 22:47:14,970 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3000
+ * Running on http://192.168.1.2:3000
+2025-09-16 22:47:14,970 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-16 22:47:14,972 - werkzeug - INFO -  * Restarting with stat
+2025-09-16 22:47:17,000 - werkzeug - WARNING -  * Debugger is active!
+2025-09-16 22:47:17,004 - werkzeug - INFO -  * Debugger PIN: 104-999-484
+2025-09-16 22:47:38,008 - werkzeug - INFO - 127.0.0.1 - - [16/Sep/2025 22:47:38] "GET / HTTP/1.1" 200 -
+2025-09-16 22:47:38,120 - werkzeug - INFO - 127.0.0.1 - - [16/Sep/2025 22:47:38] "[36mGET /static/style.css?v=2.9 HTTP/1.1[0m" 304 -
+2025-09-16 22:47:38,290 - werkzeug - INFO - 127.0.0.1 - - [16/Sep/2025 22:47:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-16 22:47:53,268 - werkzeug - INFO - 127.0.0.1 - - [16/Sep/2025 22:47:53] "POST / HTTP/1.1" 200 -
+2025-09-16 22:47:53,300 - werkzeug - INFO - 127.0.0.1 - - [16/Sep/2025 22:47:53] "[36mGET /static/style.css?v=2.9 HTTP/1.1[0m" 304 -
+2025-11-18 00:53:41,648 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3000
+ * Running on http://192.168.1.11:3000
+2025-11-18 00:53:41,649 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-18 00:53:41,653 - werkzeug - INFO -  * Restarting with stat
+2025-11-18 00:53:44,857 - werkzeug - WARNING -  * Debugger is active!
+2025-11-18 00:53:44,861 - werkzeug - INFO -  * Debugger PIN: 770-421-691
+2025-11-18 00:53:49,892 - werkzeug - INFO - 127.0.0.1 - - [18/Nov/2025 00:53:49] "GET / HTTP/1.1" 200 -
+2025-11-18 00:53:49,962 - werkzeug - INFO - 127.0.0.1 - - [18/Nov/2025 00:53:49] "[36mGET /static/style.css?v=2.9 HTTP/1.1[0m" 304 -
+2025-11-18 00:53:50,228 - werkzeug - INFO - 127.0.0.1 - - [18/Nov/2025 00:53:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-18 00:55:16,581 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3000
+ * Running on http://192.168.1.11:3000
+2025-11-18 00:55:16,581 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-18 00:55:16,583 - werkzeug - INFO -  * Restarting with stat
+2025-11-18 00:55:19,044 - werkzeug - WARNING -  * Debugger is active!
+2025-11-18 00:55:19,047 - werkzeug - INFO -  * Debugger PIN: 770-421-691
